@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sueli Centro De Beleza — Rio Doce, Olinda - PE</title>
+  <meta name="description" content="Sueli Centro De Beleza em Rio Doce, Olinda - PE. Mais de 30 anos de experiência. Especialista em Loiras e Progressivas. 4,9★ no Google. Agende pelo WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --bg-alt: #F3ECE2;
+      --surface: #FFFFFF;
+      --ink: #2A211C;
+      --ink-soft: #5C4C42;
+      --ink-muted: #827166;
+      --accent: #B88A66;
+      --accent-dark: #8E6547;
+      --accent-soft: rgba(184, 138, 102, 0.14);
+      --border: #E9DFD3;
+      --border-strong: #D9CBB8;
+      --whatsapp: #25D366;
+      --shadow-sm: 0 2px 10px rgba(42, 33, 28, 0.04);
+      --shadow-md: 0 12px 32px rgba(42, 33, 28, 0.08);
+      --shadow-lg: 0 24px 60px rgba(42, 33, 28, 0.14);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-pill: 999px;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; color: inherit; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+    }
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background-color: var(--accent);
+      display: inline-block;
+    }
+
+    h1, h2, h3, .serif { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.01em; }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(250, 247, 242, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.25s ease;
+    }
+    .site-header.scrolled { box-shadow: var(--shadow-sm); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 16px; }
+    .brand { display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-name { font-family: var(--font-serif); font-size: 1.65rem; font-weight: 600; color: var(--ink); letter-spacing: 0.02em; }
+    .brand-sub { font-size: 0.65rem; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent-dark); margin-top: 2px; }
+    .nav-links { display: flex; align-items: center; gap: 26px; }
+    .nav-links a { font-size: 0.85rem; font-weight: 500; color: var(--ink-soft); transition: color 0.2s ease; }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: var(--radius-pill);
+      font-size: 0.85rem; font-weight: 500; border: 1px solid transparent;
+      cursor: pointer; transition: all 0.22s ease; white-space: nowrap;
+    }
+    .btn-primary { background-color: var(--ink); color: var(--bg); }
+    .btn-primary:hover { background-color: var(--accent-dark); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+    .btn-accent { background-color: var(--accent); color: #FFFFFF; }
+    .btn-accent:hover { background-color: var(--accent-dark); transform: translateY(-1px); }
+    .btn-outline { background-color: transparent; border-color: var(--border-strong); color: var(--ink); }
+    .btn-outline:hover { border-color: var(--ink); background-color: rgba(42, 33, 28, 0.03); }
+    .btn-sm { padding: 9px 16px; font-size: 0.8rem; }
+
+    .menu-toggle {
+      display: none; background: transparent; border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm); width: 40px; height: 40px;
+      align-items: center; justify-content: center; cursor: pointer; color: var(--ink);
+    }
+    .mobile-drawer { display: none; background: var(--bg); border-top: 1px solid var(--border); padding: 16px 24px 24px; }
+    .mobile-drawer.open { display: flex; flex-direction: column; gap: 14px; }
+    .mobile-drawer a { font-size: 0.95rem; font-weight: 500; color: var(--ink); padding: 6px 0; border-bottom: 1px solid var(--border); }
+
+    /* Hero */
+    .hero { padding: 48px 0 68px; position: relative; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; }
+    .hero-copy { max-width: 560px; }
+    .hero-title { font-size: clamp(2.6rem, 4.7vw, 4.2rem); line-height: 1.04; color: var(--ink); margin-top: 18px; margin-bottom: 20px; }
+    .hero-title em { font-style: italic; color: var(--accent-dark); }
+    .hero-desc { font-size: 1.02rem; color: var(--ink-soft); margin-bottom: 28px; max-width: 490px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+
+    .trust-strip { display: flex; flex-wrap: wrap; gap: 22px; padding-top: 22px; border-top: 1px solid var(--border); }
+    .trust-item { display: flex; flex-direction: column; }
+    .trust-value { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 600; color: var(--ink); line-height: 1.08; }
+    .trust-label { font-size: 0.74rem; color: var(--ink-muted); margin-top: 3px; }
+
+    .hero-media { position: relative; }
+    .hero-mosaic {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 12px;
+      align-items: stretch;
+    }
+    .hero-photo {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+      background-color: var(--bg-alt);
+    }
+    .hero-photo.main { aspect-ratio: 3 / 4; }
+    .hero-side { display: flex; flex-direction: column; gap: 12px; }
+    .hero-photo.sub { flex: 1; border-radius: var(--radius-md); box-shadow: var(--shadow-md); aspect-ratio: 4 / 3; }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
+
+    .hero-badge {
+      position: absolute;
+      left: -18px;
+      bottom: 20px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      box-shadow: var(--shadow-md);
+      max-width: 235px;
+      z-index: 2;
+    }
+    .hero-badge-top { display: flex; align-items: center; gap: 6px; font-weight: 600; font-size: 0.88rem; color: var(--ink); }
+    .stars { color: #C79246; letter-spacing: 1px; font-size: 0.85rem; }
+    .hero-badge-sub { font-size: 0.74rem; color: var(--ink-muted); margin-top: 2px; }
+
+    /* Info Strip */
+    .info-bar { background-color: var(--ink); color: var(--bg); padding: 18px 0; }
+    .info-bar-grid { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 0.83rem; letter-spacing: 0.02em; }
+    .info-bar-item { display: flex; align-items: center; gap: 10px; color: rgba(250, 247, 242, 0.88); }
+    .info-dot { width: 6px; height: 6px; border-radius: 50%; background-color: var(--accent); flex-shrink: 0; }
+
+    /* Sections */
+    section { padding: 80px 0; }
+    .bg-alt { background-color: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px; flex-wrap: wrap; }
+    .section-title { font-size: clamp(2rem, 3.4vw, 3rem); line-height: 1.08; color: var(--ink); margin-top: 12px; }
+    .section-sub { font-size: 0.95rem; color: var(--ink-soft); max-width: 480px; }
+
+    /* Editorial Specialties */
+    .editorial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+    .editorial-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md);
+      overflow: hidden; display: flex; flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .editorial-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .editorial-img { aspect-ratio: 4 / 4.2; overflow: hidden; background-color: var(--bg-alt); }
+    .editorial-img img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; transition: transform 0.5s ease; }
+    .editorial-card:hover .editorial-img img { transform: scale(1.04); }
+    .editorial-body { padding: 22px 24px 24px; flex: 1; display: flex; flex-direction: column; }
+    .editorial-tag { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent-dark); margin-bottom: 8px; }
+    .editorial-body h3 { font-size: 1.55rem; line-height: 1.15; margin-bottom: 10px; color: var(--ink); }
+    .editorial-body p { font-size: 0.9rem; color: var(--ink-soft); margin-bottom: 16px; flex: 1; }
+    .editorial-link {
+      font-size: 0.82rem; font-weight: 600; color: var(--accent-dark);
+      display: inline-flex; align-items: center; gap: 6px;
+      cursor: pointer; background: none; border: none; padding: 0;
+    }
+    .editorial-link:hover { color: var(--ink); }
+
+    /* Real Results Gallery */
+    .tabs-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+    .tab-btn {
+      padding: 9px 17px; border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong); background: var(--surface);
+      font-size: 0.82rem; font-weight: 500; color: var(--ink-soft);
+      cursor: pointer; transition: all 0.2s ease;
+    }
+    .tab-btn:hover { border-color: var(--accent); color: var(--ink); }
+    .tab-btn.active { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-alt);
+      aspect-ratio: 4 / 4.6;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .gallery-item:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .gallery-item img {
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: center 20%;
+      transition: transform 0.45s ease;
+    }
+    .gallery-item:hover img { transform: scale(1.05); }
+    .gallery-overlay {
+      position: absolute; inset: auto 0 0 0;
+      padding: 36px 14px 12px;
+      background: linear-gradient(to top, rgba(28, 21, 17, 0.86), rgba(28, 21, 17, 0));
+      color: #FFFFFF;
+      display: flex; flex-direction: column; gap: 2px;
+    }
+    .gallery-cat { font-size: 0.65rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #E4C3A3; }
+    .gallery-title { font-family: var(--font-serif); font-size: 1.12rem; line-height: 1.15; font-weight: 500; }
+
+    .ig-cta-bar {
+      margin-top: 28px;
+      padding: 18px 24px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex; flex-wrap: wrap;
+      align-items: center; justify-content: space-between;
+      gap: 14px;
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+    }
+    .ig-cta-bar strong { color: var(--ink); }
+
+    /* Catalog & Booking Layout */
+    .catalog-layout { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 32px; align-items: start; }
+    .services-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .service-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .service-card.selected { border-color: var(--accent); background: #FFFCF8; box-shadow: 0 6px 20px rgba(184, 138, 102, 0.14); }
+    .service-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .service-cat { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-dark); }
+    .service-check {
+      width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--border-strong);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      color: transparent; font-size: 0.72rem; transition: all 0.2s ease;
+    }
+    .service-card.selected .service-check { background: var(--accent-dark); border-color: var(--accent-dark); color: #FFFFFF; }
+    .service-card h3 { font-size: 1.32rem; line-height: 1.2; color: var(--ink); margin-top: 4px; }
+    .service-desc { font-size: 0.84rem; color: var(--ink-soft); margin-top: 6px; }
+    .service-foot { display: flex; justify-content: space-between; align-items: center; padding-top: 12px; border-top: 1px dashed var(--border); gap: 10px; }
+    .service-price { font-size: 0.78rem; font-weight: 600; color: var(--ink-muted); }
+    .service-toggle-btn {
+      padding: 7px 13px; border-radius: var(--radius-pill); font-size: 0.76rem; font-weight: 600;
+      border: 1px solid var(--border-strong); background: transparent; color: var(--ink);
+      cursor: pointer; transition: all 0.2s ease;
+    }
+    .service-card.selected .service-toggle-btn { background: var(--accent-dark); border-color: var(--accent-dark); color: #FFFFFF; }
+
+    /* Sticky Booking Panel */
+    .booking-panel {
+      position: sticky; top: 96px;
+      background: var(--surface); border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow-md);
+    }
+    .booking-panel h3 { font-size: 1.6rem; line-height: 1.15; color: var(--ink); margin-bottom: 6px; }
+    .booking-panel .panel-sub { font-size: 0.82rem; color: var(--ink-muted); margin-bottom: 18px; }
+    .selected-box { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 14px; margin-bottom: 18px; min-height: 60px; }
+    .selected-empty { font-size: 0.8rem; color: var(--ink-muted); font-style: italic; }
+    .selected-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--surface); border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill); padding: 4px 10px;
+      font-size: 0.75rem; font-weight: 500; color: var(--ink);
+    }
+    .chip button { background: none; border: none; cursor: pointer; color: var(--ink-muted); font-size: 0.9rem; line-height: 1; padding: 0; }
+    .chip button:hover { color: var(--ink); }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 0.76rem; font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; }
+    .form-control {
+      width: 100%; padding: 10px 13px; border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm); background: var(--bg); font-size: 0.86rem; color: var(--ink);
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    .form-control:focus { outline: none; border-color: var(--accent-dark); background: #FFFFFF; }
+    .shift-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .shift-btn {
+      padding: 9px 10px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+      background: var(--bg); font-size: 0.78rem; font-weight: 500; color: var(--ink-soft);
+      cursor: pointer; text-align: center; transition: all 0.2s ease;
+    }
+    .shift-btn.active { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+    .panel-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 18px; }
+    .panel-actions .btn { width: 100%; }
+    .panel-disclaimer { font-size: 0.72rem; color: var(--ink-muted); margin-top: 12px; text-align: center; }
+
+    /* Location & Hours */
+    .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: stretch; }
+    .location-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 36px; display: flex; flex-direction: column; justify-content: space-between; }
+    .detail-list { display: flex; flex-direction: column; gap: 20px; margin: 26px 0; }
+    .detail-row { display: flex; gap: 14px; align-items: flex-start; }
+    .detail-icon {
+      width: 38px; height: 38px; border-radius: 50%; background: var(--accent-soft);
+      color: var(--accent-dark); display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; font-size: 1rem;
+    }
+    .detail-label { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-muted); }
+    .detail-val { font-size: 0.96rem; font-weight: 500; color: var(--ink); margin-top: 2px; }
+    .hours-card { background: var(--ink); color: var(--bg); border-radius: var(--radius-lg); padding: 36px; display: flex; flex-direction: column; justify-content: space-between; }
+    .hours-card h3 { font-size: 2rem; color: var(--bg); margin-top: 10px; margin-bottom: 10px; }
+    .hours-card p { color: rgba(250, 247, 242, 0.78); font-size: 0.9rem; }
+    .hours-table { margin: 24px 0; border-top: 1px solid rgba(250, 247, 242, 0.16); }
+    .hours-row { display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid rgba(250, 247, 242, 0.16); font-size: 0.9rem; }
+    .hours-row span:last-child { color: var(--accent); font-weight: 600; }
+
+    /* Footer */
+    .site-footer { border-top: 1px solid var(--border); padding: 40px 0; background: var(--bg); font-size: 0.82rem; color: var(--ink-muted); }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+    .footer-legal strong { color: var(--ink); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(24, 18, 15, 0.92);
+      display: none; align-items: center; justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      position: relative; max-width: 560px; width: 100%;
+      background: var(--surface); border-radius: var(--radius-md);
+      overflow: hidden; box-shadow: var(--shadow-lg);
+    }
+    .lightbox-inner img { width: 100%; max-height: 70vh; object-fit: contain; background: #1A1411; }
+    .lightbox-cap { padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .lightbox-cap h4 { font-family: var(--font-serif); font-size: 1.35rem; color: var(--ink); }
+    .lightbox-cap span { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent-dark); }
+    .lightbox-close {
+      position: absolute; top: 12px; right: 12px;
+      width: 36px; height: 36px; border-radius: 50%;
+      border: none; background: rgba(28, 21, 17, 0.82); color: #FFFFFF;
+      font-size: 1.3rem; line-height: 1; cursor: pointer;
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed; right: 22px; bottom: 22px; z-index: 70;
+      background: var(--ink); color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-pill); padding: 12px 18px;
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 0.84rem; font-weight: 600; box-shadow: var(--shadow-lg);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .wa-float:hover { background: var(--accent-dark); transform: translateY(-2px); }
+    .wa-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--whatsapp); }
+
+    /* Toast */
+    .toast {
+      position: fixed; left: 50%; bottom: 28px;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink); color: #FFFFFF; padding: 11px 20px;
+      border-radius: var(--radius-pill); font-size: 0.83rem; font-weight: 500;
+      box-shadow: var(--shadow-lg); opacity: 0; pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease; z-index: 110;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid, .catalog-layout, .location-grid { grid-template-columns: 1fr; }
+      .hero-badge { left: 14px; bottom: 14px; }
+      .editorial-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+      .booking-panel { position: static; }
+    }
+    @media (max-width: 720px) {
+      .nav-links, .nav-actions .btn-outline { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .editorial-grid, .services-list { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      section { padding: 56px 0; }
+      .hero { padding: 30px 0 50px; }
+      .hero-mosaic { grid-template-columns: 1fr 1fr; }
+      .hero-photo.main { aspect-ratio: 3 / 4; }
+      .location-card, .hours-card { padding: 26px; }
+      .wa-float span.wa-label { display: none; }
+      .wa-float { padding: 14px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Sueli Centro De Beleza - Início">
+        <span class="brand-name">Sueli</span>
+        <span class="brand-sub">Centro De Beleza</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#resultados">Resultados Reais</a>
+        <a href="#servicos">Serviços & Orçamento</a>
+        <a href="#localizacao">Endereço</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://instagram.com/sueli.cabelos" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">@sueli.cabelos</a>
+        <a href="https://wa.me/5581984463661?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Sueli%20Centro%20De%20Beleza." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Agendar no WhatsApp
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#especialidades">Especialidades</a>
+      <a href="#resultados">Resultados Reais</a>
+      <a href="#servicos">Serviços & Orçamento</a>
+      <a href="#localizacao">Endereço & Horários</a>
+      <a href="https://instagram.com/sueli.cabelos" target="_blank" rel="noopener noreferrer">Instagram: @sueli.cabelos</a>
+      <a href="https://wa.me/5581984463661?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Sueli%20Centro%20De%20Beleza." target="_blank" rel="noopener noreferrer">WhatsApp: (81) 98446-3661</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Rio Doce · Olinda — PE</span>
+          <h1 class="hero-title">Mais de 30 anos cuidando da sua <em>melhor versão</em>.</h1>
+          <p class="hero-desc">
+            Especialistas em <strong>Loiras e Progressivas</strong>, escova, corte, unhas e brow lamination em Rio Doce.
+            Confira nossos resultados reais e agende seu horário direto pelo WhatsApp.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#servicos" class="btn btn-primary">Solicitar Horário & Orçamento</a>
+            <a href="#resultados" class="btn btn-outline">Ver Resultados Reais</a>
+          </div>
+
+          <div class="trust-strip">
+            <div class="trust-item">
+              <span class="trust-value">4,9 ★</span>
+              <span class="trust-label">364 avaliações no Google</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-value">30+ anos</span>
+              <span class="trust-label">De experiência em Olinda</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-value">7,4 mil</span>
+              <span class="trust-label">Seguidores @sueli.cabelos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-mosaic">
+            <div class="hero-photo main">
+              <img src="assets/foto-01.jpg" alt="Resultado real de loiro suave no Sueli Centro De Beleza" />
+            </div>
+            <div class="hero-side">
+              <div class="hero-photo sub">
+                <img src="assets/foto-02.jpg" alt="Resultado real de escova modelada no Sueli Centro De Beleza" />
+              </div>
+              <div class="hero-photo sub">
+                <img src="assets/foto-03.jpg" alt="Resultado real de unhas em gel no Sueli Centro De Beleza" />
+              </div>
+            </div>
+          </div>
+          <div class="hero-badge" aria-label="Avaliação no Google">
+            <div class="hero-badge-top">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span>4,9 / 5</span>
+            </div>
+            <div class="hero-badge-sub">Fotos reais de @sueli.cabelos</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Info Bar -->
+    <div class="info-bar">
+      <div class="container info-bar-grid">
+        <div class="info-bar-item"><span class="info-dot"></span><span>Av. Fenelon Ático Leite, 40 — Rio Doce, Olinda</span></div>
+        <div class="info-bar-item"><span class="info-dot"></span><span>WhatsApp: (81) 98446-3661</span></div>
+        <div class="info-bar-item"><span class="info-dot"></span><span>Loiras · Progressivas · Unhas · Sobrancelhas</span></div>
+      </div>
+    </div>
+
+    <!-- Especialidades (Real Photos!) -->
+    <section id="especialidades" class="bg-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Especialidades do Salão</span>
+            <h2 class="section-title">Cuidado técnico com acabamento natural.</h2>
+          </div>
+          <p class="section-sub">
+            Trabalhos reais feitos na nossa cadeira em Rio Doce — do loiro iluminado à progressiva espelhada e unhas impecáveis.
+          </p>
+        </div>
+
+        <div class="editorial-grid">
+          <article class="editorial-card">
+            <div class="editorial-img">
+              <img src="assets/foto-01.jpg" alt="Loiro suave com brilho elegante no Sueli Centro De Beleza" />
+            </div>
+            <div class="editorial-body">
+              <span class="editorial-tag">Especialidade</span>
+              <h3>Loiras, Mechas & Iluminação</h3>
+              <p>Tons suaves, brilho elegante e cuidado com a saúde do fio para loiras e morenas iluminadas.</p>
+              <button class="editorial-link" data-filter-target="Cabelo">Ver serviços de cabelo →</button>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-img">
+              <img src="assets/foto-04.jpg" alt="Resultado real de progressiva com brilho e movimento" />
+            </div>
+            <div class="editorial-body">
+              <span class="editorial-tag">Especialidade</span>
+              <h3>Progressivas & Alinhamento</h3>
+              <p>Praticidade no dia a dia com fios disciplinados, sedosos e brilho espelhado sem perder a leveza.</p>
+              <button class="editorial-link" data-filter-target="Tratamentos">Ver tratamentos e progressiva →</button>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-img">
+              <img src="assets/foto-03.jpg" alt="Unhas em gel azul royal feitas no Sueli Centro De Beleza" />
+            </div>
+            <div class="editorial-body">
+              <span class="editorial-tag">Mãos & Pés</span>
+              <h3>Unhas em Gel, Manicure & Pedicure</h3>
+              <p>Acabamento impecável, cuticulagem cuidadosa e cores que vão do clássico ao marcante.</p>
+              <button class="editorial-link" data-filter-target="Manicure & Pedicure">Ver manicure e pedicure →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria de Resultados Reais -->
+    <section id="resultados">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Portfólio Real · @sueli.cabelos</span>
+            <h2 class="section-title">Resultados que falam por si.</h2>
+          </div>
+          <p class="section-sub">
+            Toque em qualquer foto para ampliar. Todas as imagens abaixo são transformações reais do perfil oficial do salão.
+          </p>
+        </div>
+
+        <div class="tabs-row" role="tablist" aria-label="Filtrar galeria de resultados">
+          <button class="tab-btn gal-tab active" data-gcat="Todos">Todos (12)</button>
+          <button class="tab-btn gal-tab" data-gcat="Loiras & Mechas">Loiras & Mechas</button>
+          <button class="tab-btn gal-tab" data-gcat="Progressiva">Progressiva</button>
+          <button class="tab-btn gal-tab" data-gcat="Corte & Escova">Corte & Escova</button>
+          <button class="tab-btn gal-tab" data-gcat="Unhas">Unhas</button>
+          <button class="tab-btn gal-tab" data-gcat="Sobrancelhas">Sobrancelhas</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+        <div class="ig-cta-bar">
+          <div>
+            Quer acompanhar os resultados novos toda semana? Siga <strong>@sueli.cabelos</strong> (1.442 posts · 7.490 seguidores).
+          </div>
+          <a href="https://instagram.com/sueli.cabelos" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+            Ver perfil no Instagram →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo de Serviços + Montador de Agendamento -->
+    <section id="servicos" class="bg-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Catálogo Interativo</span>
+            <h2 class="section-title">Monte seu agendamento em segundos.</h2>
+          </div>
+          <p class="section-sub">
+            Selecione um ou mais serviços abaixo. Como cada cabelo tem comprimento e necessidade próprios, os valores são confirmados pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="catalog-layout">
+          <div>
+            <div class="tabs-row" role="tablist" aria-label="Filtrar serviços por categoria">
+              <button class="tab-btn srv-tab active" data-cat="Todos" role="tab" aria-selected="true">Todos</button>
+              <button class="tab-btn srv-tab" data-cat="Cabelo" role="tab" aria-selected="false">Cabelo</button>
+              <button class="tab-btn srv-tab" data-cat="Tratamentos" role="tab" aria-selected="false">Tratamentos</button>
+              <button class="tab-btn srv-tab" data-cat="Manicure & Pedicure" role="tab" aria-selected="false">Manicure & Pedicure</button>
+              <button class="tab-btn srv-tab" data-cat="Sobrancelhas & Make" role="tab" aria-selected="false">Sobrancelhas & Make</button>
+            </div>
+
+            <div class="services-list" id="servicesList"></div>
+          </div>
+
+          <aside class="booking-panel" aria-label="Resumo do pedido de agendamento">
+            <h3>Solicitar horário</h3>
+            <p class="panel-sub">Escolha seus serviços e envie sua preferência pronta para o WhatsApp do salão.</p>
+
+            <div class="selected-box" id="selectedBox">
+              <p class="selected-empty" id="selectedEmpty">Nenhum serviço selecionado ainda. Toque em "+ Selecionar" ao lado.</p>
+              <div class="selected-chips" id="selectedChips"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="clientName">Seu nome</label>
+              <input type="text" id="clientName" class="form-control" placeholder="Ex.: Maria Clara" />
+            </div>
+
+            <div class="form-group">
+              <label for="prefDay">Dia desejado</label>
+              <input type="text" id="prefDay" class="form-control" placeholder="Ex.: Sábado ou esta quinta" />
+            </div>
+
+            <div class="form-group">
+              <label>Turno de preferência</label>
+              <div class="shift-grid">
+                <button type="button" class="shift-btn active" data-shift="Manhã (8h–12h)">Manhã (8h–12h)</button>
+                <button type="button" class="shift-btn" data-shift="Tarde (12h–16h)">Tarde (12h–16h)</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="clientNotes">Observações (opcional)</label>
+              <textarea id="clientNotes" class="form-control" rows="2" placeholder="Ex.: cabelo longo, retoque de mechas..."></textarea>
+            </div>
+
+            <div class="panel-actions">
+              <button type="button" id="sendWaBtn" class="btn btn-primary">Enviar pedido no WhatsApp</button>
+              <button type="button" id="copyMsgBtn" class="btn btn-outline">Copiar mensagem</button>
+            </div>
+
+            <p class="panel-disclaimer">Confirmação de agenda e valores diretamente com a equipe.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização e Horários -->
+    <section id="localizacao">
+      <div class="container">
+        <div class="location-grid">
+          <div class="location-card">
+            <div>
+              <span class="eyebrow">Venha nos visitar</span>
+              <h2 class="section-title">No coração de Rio Doce, Olinda.</h2>
+
+              <div class="detail-list">
+                <div class="detail-row">
+                  <div class="detail-icon" aria-hidden="true">⌖</div>
+                  <div>
+                    <div class="detail-label">Endereço</div>
+                    <div class="detail-val">Av. Fenelon Ático Leite, 40 — Rio Doce<br />Olinda - PE, 53150-500</div>
+                  </div>
+                </div>
+
+                <div class="detail-row">
+                  <div class="detail-icon" aria-hidden="true">✆</div>
+                  <div>
+                    <div class="detail-label">Telefone / WhatsApp</div>
+                    <div class="detail-val"><a href="tel:+5581984463661">(81) 98446-3661</a></div>
+                  </div>
+                </div>
+
+                <div class="detail-row">
+                  <div class="detail-icon" aria-hidden="true">★</div>
+                  <div>
+                    <div class="detail-label">Reputação no Google</div>
+                    <div class="detail-val">4,9 de 5 estrelas (364 avaliações)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <a href="https://www.google.com/maps/search/?api=1&query=R.+Fenelon+%C3%81tico+Leite,+40+-+Rio+Doce,+Olinda+-+PE,+53150-500" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Abrir no Google Maps
+              </a>
+              <a href="https://instagram.com/sueli.cabelos" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Instagram @sueli.cabelos
+              </a>
+            </div>
+          </div>
+
+          <div class="hours-card">
+            <div>
+              <span class="eyebrow" style="color: var(--accent);">Funcionamento</span>
+              <h3>Horário de atendimento</h3>
+              <p>Para garantir um atendimento calmo e sem espera, recomendamos confirmar seu horário pelo WhatsApp.</p>
+
+              <div class="hours-table">
+                <div class="hours-row">
+                  <span>Atendimento diário (consulte dias)</span>
+                  <span>8h às 16h</span>
+                </div>
+                <div class="hours-row">
+                  <span>Sábados</span>
+                  <span>Abertura às 8h</span>
+                </div>
+                <div class="hours-row">
+                  <span>Agendamentos e valores</span>
+                  <span>Via WhatsApp</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://wa.me/5581984463661?text=Ol%C3%A1!%20Quais%20hor%C3%A1rios%20est%C3%A3o%20dispon%C3%ADveis%20esta%20semana%3F" target="_blank" rel="noopener noreferrer" class="btn btn-accent" style="width:100%;">
+              Consultar agenda da semana
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-legal">
+        <strong>Sueli Centro De Beleza</strong> · CNPJ 31.420.808/0001-51 · Rio Doce, Olinda - PE
+      </div>
+      <div>
+        Portfólio fotográfico real de <strong>@sueli.cabelos</strong>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizar foto">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">×</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-cap">
+        <div>
+          <span id="lightboxCat"></span>
+          <h4 id="lightboxTitle"></h4>
+        </div>
+        <a id="lightboxCta" href="https://wa.me/5581984463661" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Quero esse resultado</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/5581984463661?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Sueli%20Centro%20De%20Beleza." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Agendar no WhatsApp">
+    <span class="wa-dot" aria-hidden="true"></span>
+    <span class="wa-label">Agendar no WhatsApp</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const WHATSAPP_NUMBER = "5581984463661";
+
+      const GALLERY = [
+        { cat: "Loiras & Mechas", title: "Cor suave, brilho elegante", img: "assets/foto-01.jpg" },
+        { cat: "Corte & Escova", title: "Escova modelada de respeito", img: "assets/foto-02.jpg" },
+        { cat: "Corte & Escova", title: "Novo corte, nova versão", img: "assets/foto-05.jpg" },
+        { cat: "Loiras & Mechas", title: "Morena iluminada com movimento", img: "assets/foto-06.jpg" },
+        { cat: "Loiras & Mechas", title: "Loira iluminada no salão", img: "assets/foto-07.jpg" },
+        { cat: "Loiras & Mechas", title: "Iluminação e ondas", img: "assets/foto-08.jpg" },
+        { cat: "Progressiva", title: "Progressiva com leveza", img: "assets/foto-04.jpg" },
+        { cat: "Progressiva", title: "Antes e depois espelhado", img: "assets/foto-09.jpg" },
+        { cat: "Progressiva", title: "Depois da progressiva", img: "assets/foto-10.jpg" },
+        { cat: "Unhas", title: "Unhas em gel azul royal", img: "assets/foto-03.jpg" },
+        { cat: "Unhas", title: "Unhas azul tiffany", img: "assets/foto-11.jpg" },
+        { cat: "Sobrancelhas", title: "Antes e depois Brow Lamination", img: "assets/foto-12.jpg" }
+      ];
+
+      const SERVICES = [
+        { id: "loiras", category: "Cabelo", name: "Mechas / Loiras", desc: "Especialidade da casa: iluminação personalizada, cor suave e brilho elegante." },
+        { id: "escova", category: "Cabelo", name: "Escova & Finalização", desc: "Escova modelada ou lisa com acabamento de brilho e movimento natural." },
+        { id: "corte", category: "Cabelo", name: "Corte Feminino", desc: "Corte pensado para valorizar o caimento do fio e renovar o visual." },
+        { id: "progressiva", category: "Tratamentos", name: "Progressiva & Alinhamento", desc: "Especialidade da casa: fios alinhados, brilho espelhado e praticidade diária." },
+        { id: "hidratacao", category: "Tratamentos", name: "Hidratação & Nutrição", desc: "Reposição de água e maciez para devolver leveza aos cabelos ressecados." },
+        { id: "reconstrucao", category: "Tratamentos", name: "Reconstrução Capilar", desc: "Cuidado direcionado para fortalecer fios frágeis ou após química." },
+        { id: "manicure", category: "Manicure & Pedicure", name: "Manicure Tradicional", desc: "Cuidado completo das cutículas, lixamento e esmaltação à sua escolha." },
+        { id: "pedicure", category: "Manicure & Pedicure", name: "Pedicure Completa", desc: "Higienização delicada, cuidado das unhas dos pés e acabamento duradouro." },
+        { id: "esmalte-gel", category: "Manicure & Pedicure", name: "Unhas em Gel", desc: "Brilho intenso e maior durabilidade com acabamento impecável." },
+        { id: "brow", category: "Sobrancelhas & Make", name: "Brow Lamination & Sobrancelhas", desc: "Alinhamento sutil e natural para realçar o olhar com praticidade." },
+        { id: "make-social", category: "Sobrancelhas & Make", name: "Maquiagem Social", desc: "Produção leve ou marcante para festas, formaturas e eventos especiais." }
+      ];
+
+      let activeGalCat = "Todos";
+      let activeCategory = "Todos";
+      let selectedShift = "Manhã (8h–12h)";
+      const selectedIds = new Set();
+
+      const header = document.getElementById("siteHeader");
+      const menuToggle = document.getElementById("menuToggle");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+      const galleryGrid = document.getElementById("galleryGrid");
+      const servicesList = document.getElementById("servicesList");
+      const selectedEmpty = document.getElementById("selectedEmpty");
+      const selectedChips = document.getElementById("selectedChips");
+      const clientName = document.getElementById("clientName");
+      const prefDay = document.getElementById("prefDay");
+      const clientNotes = document.getElementById("clientNotes");
+      const sendWaBtn = document.getElementById("sendWaBtn");
+      const copyMsgBtn = document.getElementById("copyMsgBtn");
+      const toastEl = document.getElementById("toast");
+
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxCat = document.getElementById("lightboxCat");
+      const lightboxTitle = document.getElementById("lightboxTitle");
+      const lightboxCta = document.getElementById("lightboxCta");
+      const lightboxClose = document.getElementById("lightboxClose");
+
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2800);
+      }
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 12) header.classList.add("scrolled");
+        else header.classList.remove("scrolled");
+      });
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = mobileDrawer.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+      mobileDrawer.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileDrawer.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      function renderGallery() {
+        const list = activeGalCat === "Todos"
+          ? GALLERY
+          : GALLERY.filter((item) => item.cat === activeGalCat);
+        galleryGrid.innerHTML = "";
+        list.forEach((item) => {
+          const el = document.createElement("figure");
+          el.className = "gallery-item";
+          el.innerHTML = `
+            <img src="${item.img}" alt="${item.title} - Sueli Centro De Beleza" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">${item.cat}</span>
+              <span class="gallery-title">${item.title}</span>
+            </figcaption>
+          `;
+          el.addEventListener("click", () => openLightbox(item));
+          galleryGrid.appendChild(el);
+        });
+      }
+
+      function openLightbox(item) {
+        lightboxImg.src = item.img;
+        lightboxImg.alt = item.title;
+        lightboxCat.textContent = item.cat;
+        lightboxTitle.textContent = item.title;
+        const msg = `Olá! Vi a foto "${item.title}" (${item.cat}) no site do Sueli Centro De Beleza e gostaria de saber valores e horários.`;
+        lightboxCta.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+        lightbox.classList.add("open");
+      }
+
+      lightboxClose.addEventListener("click", () => lightbox.classList.remove("open"));
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) lightbox.classList.remove("open");
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") lightbox.classList.remove("open");
+      });
+
+      function renderServices() {
+        const filtered = activeCategory === "Todos"
+          ? SERVICES
+          : SERVICES.filter((s) => s.category === activeCategory);
+        servicesList.innerHTML = "";
+        filtered.forEach((service) => {
+          const isSelected = selectedIds.has(service.id);
+          const card = document.createElement("article");
+          card.className = "service-card" + (isSelected ? " selected" : "");
+          card.innerHTML = `
+            <div>
+              <div class="service-top">
+                <span class="service-cat">${service.category}</span>
+                <span class="service-check" aria-hidden="true">${isSelected ? "✓" : ""}</span>
+              </div>
+              <h3>${service.name}</h3>
+              <p class="service-desc">${service.desc}</p>
+            </div>
+            <div class="service-foot">
+              <span class="service-price">Valor sob consulta</span>
+              <button type="button" class="service-toggle-btn">${isSelected ? "Selecionado" : "+ Selecionar"}</button>
+            </div>
+          `;
+          card.querySelector(".service-toggle-btn").addEventListener("click", () => {
+            if (selectedIds.has(service.id)) selectedIds.delete(service.id);
+            else selectedIds.add(service.id);
+            renderServices();
+            renderSelected();
+          });
+          servicesList.appendChild(card);
+        });
+      }
+
+      function renderSelected() {
+        selectedChips.innerHTML = "";
+        if (selectedIds.size === 0) {
+          selectedEmpty.style.display = "block";
+          return;
+        }
+        selectedEmpty.style.display = "none";
+        SERVICES.filter((s) => selectedIds.has(s.id)).forEach((service) => {
+          const chip = document.createElement("span");
+          chip.className = "chip";
+          chip.innerHTML = `<span>${service.name}</span>`;
+          const removeBtn = document.createElement("button");
+          removeBtn.type = "button";
+          removeBtn.setAttribute("aria-label", `Remover ${service.name}`);
+          removeBtn.textContent = "×";
+          removeBtn.addEventListener("click", () => {
+            selectedIds.delete(service.id);
+            renderServices();
+            renderSelected();
+          });
+          chip.appendChild(removeBtn);
+          selectedChips.appendChild(chip);
+        });
+      }
+
+      function buildMessage() {
+        const chosen = SERVICES.filter((s) => selectedIds.has(s.id)).map((s) => s.name);
+        const nameVal = clientName.value.trim();
+        const dayVal = prefDay.value.trim();
+        const notesVal = clientNotes.value.trim();
+        const lines = [];
+        lines.push("Olá! Vim pelo site do Sueli Centro De Beleza e gostaria de consultar valores e horários.");
+        if (nameVal) lines.push(`Nome: ${nameVal}`);
+        lines.push(chosen.length > 0 ? `Serviços de interesse: ${chosen.join(", ")}` : "Serviços de interesse: Gostaria de uma recomendação / orçamento.");
+        if (dayVal) lines.push(`Dia desejado: ${dayVal}`);
+        lines.push(`Turno preferido: ${selectedShift}`);
+        if (notesVal) lines.push(`Observações: ${notesVal}`);
+        return lines.join("\n");
+      }
+
+      document.querySelectorAll(".gal-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeGalCat = btn.getAttribute("data-gcat");
+          document.querySelectorAll(".gal-tab").forEach((b) => b.classList.toggle("active", b === btn));
+          renderGallery();
+        });
+      });
+
+      document.querySelectorAll(".srv-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.getAttribute("data-cat");
+          document.querySelectorAll(".srv-tab").forEach((b) => {
+            const isAct = b === btn;
+            b.classList.toggle("active", isAct);
+            b.setAttribute("aria-selected", String(isAct));
+          });
+          renderServices();
+        });
+      });
+
+      document.querySelectorAll("[data-filter-target]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetCat = btn.getAttribute("data-filter-target");
+          activeCategory = targetCat;
+          document.querySelectorAll(".srv-tab").forEach((b) => {
+            const isAct = b.getAttribute("data-cat") === targetCat;
+            b.classList.toggle("active", isAct);
+            b.setAttribute("aria-selected", String(isAct));
+          });
+          renderServices();
+          document.getElementById("servicos").scrollIntoView({ behavior: "smooth" });
+        });
+      });
+
+      document.querySelectorAll(".shift-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectedShift = btn.getAttribute("data-shift");
+          document.querySelectorAll(".shift-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        });
+      });
+
+      sendWaBtn.addEventListener("click", () => {
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildMessage())}`;
+        window.open(url, "_blank", "noopener,noreferrer");
+        showToast("Abrindo conversa no WhatsApp...");
+      });
+
+      copyMsgBtn.addEventListener("click", () => {
+        const msg = buildMessage();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(msg).then(() => showToast("Mensagem copiada! Cole no WhatsApp.")).catch(() => fallbackCopy(msg));
+        } else {
+          fallbackCopy(msg);
+        }
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); showToast("Mensagem copiada! Cole no WhatsApp."); }
+        catch (err) { showToast("Não foi possível copiar automaticamente."); }
+        document.body.removeChild(ta);
+      }
+
+      renderGallery();
+      renderServices();
+      renderSelected();
+    })();
+  </script>
+</body>
+</html>
